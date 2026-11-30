@@ -1,0 +1,253 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f7f8;
+}
+
+#cabeceralogo {
+    width: 100%;
+    min-height: 150px;
+    padding: 35px 20px;
+    background-color: #0f76a0;
+    display: flex;
+    align-items: center;
+}
+
+#cabeceralogo > div {
+    max-width: 960px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+#cabeceralogo h1 {
+    font: bold 48px Arial, sans-serif;
+    color: #ffffff;
+}
+
+#menuprincipal {
+    width: 100%;
+    background-color: #9FC8D9;
+    border-top: 1px solid #094660;
+    border-bottom: 1px solid #094660;
+    padding: 0 20px;
+}
+
+#menuprincipal > div {
+    max-width: 960px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+#menuprincipal ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 10px;
+}
+
+#menuprincipal li {
+    padding: 15px 12px;
+    transition: background-color 0.2s;
+}
+
+#menuprincipal li:hover {
+    background-color: #6FACC6;
+}
+
+#menuprincipal a {
+    font: bold 16px Arial, sans-serif;
+    color: #333333;
+    text-decoration: none;
+    display: block;
+}
+
+main {
+    width: 100%;
+    padding: 30px 20px;
+}
+
+main > div {
+    max-width: 960px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+#articulosprincipales {
+    flex: 1;
+    padding-top: 30px;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+}
+
+#infoadicional {
+    width: 280px;
+    padding: 20px;
+    background-color: #E7F1F5;
+    border-radius: 10px;
+}
+
+#infoadicional h1 {
+    font: bold 18px Arial, sans-serif;
+    color: #333333;
+    margin-bottom: 15px;
+}
+
+article {
+    position: relative;
+    padding: 0 40px 30px 40px;
+}
+
+article time {
+    display: block;
+    position: absolute;
+    top: -5px;
+    left: -55px;
+    width: 80px;
+    padding: 12px 5px;
+    background-color: #094660;
+    box-shadow: 3px 3px 5px rgba(100, 100, 100, 0.7);
+    border-radius: 5px;
+}
+
+.numerodia {
+    font: bold 32px Verdana, sans-serif;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+.nombredia {
+    font: 12px Verdana, sans-serif;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+article h1 {
+    margin-bottom: 10px;
+    font: bold 28px Georgia, sans-serif;
+}
+
+article p {
+    font: 18px Georgia, sans-serif;
+    line-height: 1.5;
+}
+
+figure {
+    margin: 15px 0;
+}
+
+figure img {
+    max-width: 100%;
+    width: 120px;
+    height: auto;
+    padding: 5px;
+    border: 1px solid #cccccc;
+}
+
+#pielogo {
+    width: 100%;
+    padding: 30px 20px;
+    background-color: #0F76A0;
+}
+
+#pielogo > div {
+    max-width: 960px;
+    width: 100%;
+    margin: 0 auto;
+    background-color: #9FC8D9;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    padding: 25px;
+    gap: 20px;
+}
+
+.seccionpie {
+    flex: 1;
+}
+
+.seccionpie h1 {
+    font: bold 18px Arial, sans-serif;
+    margin-bottom: 10px;
+    color: #094660;
+}
+
+.seccionpie p, .seccionpie address {
+    font: 15px Arial, sans-serif;
+    margin-bottom: 5px;
+}
+
+.seccionpie a {
+    color: #333333;
+    text-decoration: none;
+}
+
+.seccionpie a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 1060px) {
+    article time {
+        position: static;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        width: auto;
+        padding: 6px 12px;
+        margin-bottom: 12px;
+    }
+
+    .numerodia {
+        font-size: 18px;
+    }
+
+    .nombredia {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 768px) {
+    #cabeceralogo h1 {
+        font-size: 32px;
+        text-align: center;
+    }
+
+    #menuprincipal ul {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    #menuprincipal li {
+        border-bottom: 1px solid rgba(9, 70, 96, 0.2);
+        text-align: center;
+    }
+
+    main > div {
+        flex-direction: column;
+    }
+
+    #articulosprincipales,
+    #infoadicional {
+        width: 100%;
+    }
+
+    article {
+        padding: 0 20px 25px 20px;
+    }
+
+    article h1 {
+        font-size: 24px;
+    }
+
+    #pielogo > div {
+        flex-direction: column;
+        text-align: center;
+    }
+}
